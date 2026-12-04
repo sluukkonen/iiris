@@ -1611,10 +1611,10 @@
     "@rollup/pluginutils" "^3.1.0"
     magic-string "^0.25.7"
 
-"@rollup/plugin-virtual@2.1.0":
-  version "2.1.0"
-  resolved "https://registry.yarnpkg.com/@rollup/plugin-virtual/-/plugin-virtual-2.1.0.tgz#a77bfd0dff74f0203401c75287ff4d1a1cfbc816"
-  integrity sha512-CPPAtlKT53HFqC8jFHb/V5WErpU8Hrq2TyCR0A7kPQMlF2wNUf0o1xuAc+Qxj8NCZM0Z3Yvl+FbUXfJjVWqDwA==
+"@rollup/plugin-virtual@3.1.0":
+  version "3.1.0"
+  resolved "https://registry.yarnpkg.com/@rollup/plugin-virtual/-/plugin-virtual-3.1.0.tgz#15f2e56af2f061b1f54991f58e6682ef8432cba8"
+  integrity sha512-nMRXoOgdB2eCjgcDONj8wks8E6/4fPqTeNCvF6E+eyB1uW/WM6EFTGHJlCEr4TYDucSgxMfl28ckYl+u4VmD6g==
 
 "@rollup/pluginutils@^3.1.0":
   version "3.1.0"
